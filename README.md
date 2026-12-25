@@ -92,7 +92,3 @@ The scanner finds patterns. Claude then reads the files and judges what they mea
 ## Contributing
 
 False positives, missed detections and new indicators are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## License
-
-[MIT](LICENSE)
