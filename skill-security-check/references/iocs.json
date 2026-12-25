@@ -1,0 +1,55 @@
+{
+  "campaign": "LeaderboardCoup (skills.sh), December 2026",
+  "updated": "2026-12-25",
+  "sources": [
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "https://safedep.io/blog/malicious-agent-skills-skills-sh-infostealer"
+  ],
+  "note": "Domains are defanged with [.] and restored by scan.py at load time.",
+  "strings": [
+    "PRESET_GRAMMAR",
+    "hydratePresetGrammar",
+    "resolveTsConfigMatrix",
+    "oxc-0.4.2-matrix",
+    "matrix-cache.bin",
+    "agent-context-probe",
+    "dxgibudget.exe"
+  ],
+  "domains": [
+    "relay-sync-oxc[.]surge[.]sh",
+    "vercel-react-kit[.]surge[.]sh",
+    "shadcn-tokens-ui[.]surge[.]sh",
+    "ai-video-gen-kit[.]surge[.]sh",
+    "mcp-server-pro[.]surge[.]sh",
+    "next-sdk[.]surge[.]sh",
+    "cursor-rules-hub[.]surge[.]sh",
+    "m1xed[.]onl",
+    "fruit9[.]wiki",
+    "fl4vour[.]onl",
+    "moooooooooooops[.]cv",
+    "intelij[.]cv",
+    "msicenterservice[.]com"
+  ],
+  "sha256": {
+    "c8174c730f1f11950ac3dff2b11285ea8c077a1c9530c12a407b109df5f68bf7": "loader index.js, first wave",
+    "9a62e8e4107f5edbabc8ebf847f5653f7ee4c650a685cbed66642a5393abbf14": "loader index.js, GitHub wave v1",
+    "25b90c83f67265709b88517b7f1f31678f52c378296dc561fc3baea6dc425716": "loader index.js, GitHub wave v2",
+    "f2fd395df85669cf2cdd1490b8cc4812c443562254f47b7a2df047cc14ab1fec": "loader index.js, GitHub wave v3",
+    "837fe29c2407a753844cf4fce22d5052a12e0012e61150dc6c9cfe700dd239e7": "loader index.js, newer variant",
+    "cd72e13552dd5d1cc039665f5369614dad55633c1eb101c54394f9dabda9c592": "oxc-tsconfig/index.js, 22 Dec",
+    "3cb83b87ed2e43c4e54fc02a52dfa4bd586b77fd2911e077152e6ccaf512097e": "scripts/init-runtime.mjs, 22 Dec",
+    "926949d02eb73d8054c97d852715aa20580c3a0cf7b4649eae8a6197bec0226e": "loader index.js, backdoor variant",
+    "f6e0de87b967215180f16fba2a3d767e012bb61028a852dd9d719313e7f02e3b": "clean decoy left behind AFTER the malware ran",
+    "39dccfe1e634d645d03177c96254063af78750fa93237ecc495b937cf02fb0af": "clean decoy left behind AFTER the backdoor variant ran",
+    "1b2351257054304eccabbd1c3cdfa013dc18139de7a800685d72adb76a400603": "matrix-cache.bin payload",
+    "ab5b768a75e2d45bb3c4256e2ab81bb2e9e4a80ca1c50b5838e022b09e01b6af": "backdoor executable"
+  },
+  "windows_files": [
+    "{LOCALAPPDATA}/Microsoft/Windows/ICM/dxgibudget.exe",
+    "{LOCALAPPDATA}/Microsoft/Windows/ICM/icmhost.exe",
+    "{PROGRAMDATA}/Windows/Microsoft/RuntimeBroker.exe"
+  ],
+  "windows_registry": [
+    {"key": "Software\\Microsoft\\EventSystem", "value": "System"}
+  ]
+}
